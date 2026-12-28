@@ -620,3 +620,88 @@ transform: translateY(-5px);
 text-shadow: 0 0 8px rgba(255, 182, 205, 0.85),
 0 0 8px rgba(255, 255, 255, 0.5);
 }
+/* 作品カード内の画像・動画サイズ調整（末尾） */
+.pf-card-img-wrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background-color: #f6f4f2; /* モックアップの余白になじむ色 */
+}
+
+.pf-card-img-wrap .pf-card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain !important; /* 端を切らずに全体を表示 */
+  display: block;
+}
+
+.pf-card-img-wrap video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* 画像本体は切れていないのに表示だけ切れる場合の強めな調整 */
+.pf-card-img-wrap .pf-card-img--yakiniku {
+  width: 92% !important;      /* 少しだけ小さくして左右に余裕を持たせる */
+  height: auto !important;
+  max-height: 100% !important;
+  margin: 0 auto !important;  /* 中央揃え */
+  object-fit: contain !important;
+  display: block !important;
+}
+
+.nav-instagram {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+}
+
+.nav-instagram:hover {
+  opacity: 0.8;
+}
+
+.nav-contact {
+  color: #c084fc !important;
+}
+
+.nav-contact:hover {
+  color: #d8b4fe !important;
+}
+/* スマホ対応（768px以下） */
+@media (max-width: 768px) {
+  /* ヘッダー／ナビが横にはみ出さないように折り返し・間隔調整 */
+  .nav {
+    flex-wrap: wrap;
+    gap: 12px 16px;
+    font-size: 14px;
+  }
+
+  .nav-instagram svg {
+    width: 24px;
+    height: 24px;
+  }
+
+  /* 作品カードを1列にして余白を確保 */
+  .works-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .pf-card-img-wrap {
+    aspect-ratio: 16 / 10;
+  }
+
+  /* メール相談ボタンをタップしやすいサイズに */
+  .btn-mail {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 48px;
+    box-sizing: border-box;
+  }
+}
