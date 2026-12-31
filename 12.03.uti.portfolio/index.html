@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio | 可愛い×伝わるWebデザイン＆制作</title>
+<!-- Google Fonts：丸みがあって読みやすい日本語フォント -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;500;700&family=Quicksand:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style2.css">
+<style>
+  .pf-card {
+    display: flex;
+    flex-direction: column;
+    background-color: #f4f4f6;
+    border-radius: 20px;
+    overflow: hidden;
+    text-decoration: none;
+    color: #333333;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .pf-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25);
+  }
+
+  .pf-card-img-wrap {
+    position: relative;
+    background-color: #ffffff;
+    border-bottom: 1px solid #e8e8ec;
+    padding: 48px 16px 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .pf-card-img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 12px;
+  }
+
+  .pf-card-img-wrap .pf-badge {
+    position: absolute;
+    top: 14px;
+    left: 14px;
+    background-color: #fff0f3;
+    color: #d96b7d;
+    font-size: 12px;
+    font-weight: bold;
+    padding: 5px 14px;
+    border-radius: 20px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+    z-index: 2;
+  }
+
+  .pf-card-body {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    padding: 24px;
+  }
+
+  .pf-card-title {
+    font-size: 20px;
+    font-weight: bold;
+    margin: 0 0 12px;
+    color: #2b2b2b;
+  }
+
+  .pf-card-desc {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #555555;
+    margin: 0 0 20px;
+    flex-grow: 1;
+  }
+
+  .pf-card-meta {
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 14px 16px;
+    margin-bottom: 20px;
+    font-size: 13px;
+    line-height: 1.7;
+    color: #444444;
+  }
+
+  .pf-card-meta p {
+    margin: 0;
+  }
+
+  .pf-card-link {
+    font-size: 14px;
+    font-weight: bold;
+    color: #e06d80;
+    margin-top: auto;
+  }
+</style>
+
+</head>
+
+<body>
+<canvas id="tokimekiCosmicCanvas" class="tokimeki-bg-canvas" aria-hidden="true"></canvas>
+
+<!-- ヘッダー -->
+<header class="header">
+
+<div class="header-inner">
+<a href="#" class="logo">My Portfolio<span>.</span></a>
+<nav class="nav">
+  <a href="#works">Works</a>
+  <a href="#skills">Skills</a>
+  <a href="#about">About</a>
+ <a
+  href="https://www.instagram.com/k_matu.art/"
+  target="_blank"
+  rel="noopener noreferrer"
+  aria-label="Instagram"
+  class="nav-instagram"
+>
+  <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true">
+    <defs>
+      <radialGradient id="ig-grad" cx="30%" cy="107%" r="150%">
+        <stop offset="0%" stop-color="#fdf497" />
+        <stop offset="5%" stop-color="#fdf497" />
+        <stop offset="45%" stop-color="#fd5949" />
+        <stop offset="60%" stop-color="#d6249f" />
+        <stop offset="90%" stop-color="#285AEB" />
+      </radialGradient>
+    </defs>
+    <rect x="2" y="2" width="20" height="20" rx="5" ry="5" fill="url(#ig-grad)" />
+    <circle cx="12" cy="12" r="4" fill="none" stroke="#ffffff" stroke-width="2" />
+    <circle cx="17.5" cy="6.5" r="1.2" fill="#ffffff" />
+  </svg>
+</a>
+  <a href="#contact" class="nav-contact">Contact</a>
+</nav>
+
+    </nav>
+</div>
+</header>
+
+<!-- ファーストビュー -->
+<section class="hero">
+<div class="container hero-inner">
+<p class="hero-tag">Web Design &amp; Frontend Development</p>
+<h1 class="hero-title">
+「可愛い」と「使いやすさ」で、<br>
+想いが届くWebサイトを形にします。
+</h1>
+<p class="hero-lead">
+デザインからコーディング・公開まで一貫して対応。<br>
+PCでもスマホでも心地よく見られるサイト制作をお届けします。
+</p>
+<a href="#works" class="btn-primary">制作実績を見る ↓</a>
+</div>
+</section>
+
+<!-- 作品紹介（PC・スマホ WebPモックアップ集） -->
+<section id="works" class="section works">
+<div class="container">
+<div class="section-header">
+<span class="en-title">Works</span>
+<h2>制作実績</h2>
+<p class="section-desc">PC・スマートフォン両対応のレスポンシブデザインで制作しています。</p>
+</div>
+
+
+<div class="works-grid">
+  <!-- 1番目：農園 Webサイト -->
+<a href="https://happyreo3728-ship-it.github.io/nouen" target="_blank" rel="noopener noreferrer" class="pf-card">
+  <div class="pf-card-img-wrap">
+    <span class="pf-badge">ブランドサイト制作</span>
+    <img src="images/ya.s.webp"alt="農園 Webサイト モックアップ" class="pf-card-img">
+  </div>
+  <div class="pf-card-body">
+    <h3 class="pf-card-title">農園 Webサイト</h3>
+    <p class="pf-card-desc">
+      自然の恵みや農園のこだわりが伝わるデザインで制作しました。PC・スマートフォンどちらからでも見やすく、写真の魅力を引き立てる構成にしています。
+    </p>
+    <div class="pf-card-meta">
+      <p><strong>担当範囲：</strong>デザイン / HTML・CSS / レスポンシブ実装</p>
+      <p><strong>使用ツール：</strong>VS Code / Photoshop など</p>
+    </div>
+    <span class="pf-card-link">実際のサイトを見る →</span>
+  </div>
+</a>
+
+<!-- 2番目：Maison de Lueurs -->
+<a href="https://happyreo3728-ship-it.github.io/maison-de-lueurs/" target="_blank" rel="noopener noreferrer" class="pf-card">
+  <div class="pf-card-img-wrap">
+    <span class="pf-badge">ブランドサイト制作</span>
+    <img src="images/gaku1.webp" alt="Maison de Lueurs モックアップ" class="pf-card-img">
+  </div>
+  <div class="pf-card-body">
+    <h3 class="pf-card-title">Maison de Lueurs</h3>
+    <p class="pf-card-desc">
+      ブランドの世界観を大切にした上品で洗練されたWebサイトです。余白とフォントのバランスにこだわり、心地よい閲覧体験を目指しました。
+    </p>
+    <div class="pf-card-meta">
+      <p><strong>担当範囲：</strong>デザイン / HTML・CSS / レスポンシブ実装</p>
+      <p><strong>使用ツール：</strong>VS Code / Photoshop など</p>
+    </div>
+    <span class="pf-card-link">実際のサイトを見る →</span>
+  </div>
+</a>
+    
+<!-- 作品カード 3-->
+<article class="work-card">
+<div class="mockup-frame">
+<img src="images/k.yakiniku.webp" alt="韓国の季節料理をテーマにしたレストランのWebサイトデザイン" loading="eager">
+<span class="work-badge">ブランドサイト制作</span>
+</div>
+<div class="work-body">
+<h3 class="work-title">韓国の季節料理レストラン Webサイト</h3>
+<p class="work-desc">
+韓国の食文化と季節の食材を、上品な余白と温かみのある配色で表現したブランドサイト。PC・スマートフォンの両方で洗練された印象になるレスポンシブデザインです。
+</p>
+<ul class="work-meta">
+<li><strong>担当範囲：</strong>企画・デザイン / コーディング</li>
+<li><strong>使用ツール：</strong>Photoshop / Photopea / HTML・CSS</li>
+</ul>
+<a href="projects/2_japanese_restaurant/index.html" class="work-link" target="_blank" rel="noopener">実際のサイトを見る →</a>
+</div>
+</article>
+
+<!-- 作品カード 4 -->
+<article class="work-card">
+<div class="mockup-frame">
+<img src="images/zizu.p.s.webp" alt="ふらっとルート（地図・お出かけルート案内アプリ" loading="lazy">
+<span class="work-badge">ブランドサイト制作</span>
+</div>
+<div class="work-body">
+<h3 class="work-title">ふらっとルート　パンダとお散歩・ドライブ</h3>
+<p class="work-desc">
+お散歩やドライブ行き先をランダムに提案してくれる地図運動型Webアプリ。親しみやすいパンターの散歩アプリを制作しました。
+</p>
+<ul class="work-meta">
+<li><strong>担当範囲：</strong>企画・デザイン / コーディング</li>
+<li><strong>使用技術：</strong>HTML / CSS / JavaScript</li>
+</ul>
+<a href="https://furatto-route-zzii.onrender.com" class="work-link" target="_blank" rel="noopener">実際のサイトを見る →</a>
+</div>
+</article>
+
+<!-- 作品カード 5-->
+<article class="work-card">
+<div class="mockup-frame">
+<!-- ★ここにPCとスマホが並んだWebPモックアップ画像を指定 -->
+<img src="images/wagasi-mockup.webp" alt="和菓子専門店のWebサイトモックアップ" loading="lazy">
+<span class="work-badge">Webサイト制作</span>
+</div>
+<div class="work-body">
+<h3 class="work-title">老舗和菓子店 ブランドサイト</h3>
+<p class="work-desc">
+季節の和菓子の魅力が伝わるよう、上品な余白と柔らかな色彩でデザイン。スマホからの店舗アクセス確認や商品閲覧のしやすさを重視しました。
+</p>
+<ul class="work-meta">
+<li><strong>担当範囲：</strong>デザイン / HTML・CSS / レスポンシブ実装</li>
+<li><strong>使用ツール：</strong>Photoshop / VS Code</li>
+</ul>
+<a href="https://st964708.static.jp/wakasi/" class="work-link" target="_blank" rel="noopener">実際のサイトを見る →</a>
+</div>
+</article>
+
+<!-- 作品カード 6-->
+<article class="work-card">
+<div class="mockup-frame">
+<img src="images/yasai-mockup.webp" alt="農園直販Webアプリのモックアップ" loading="lazy">
+<span class="work-badge">Webアプリ・UI</span>
+</div>
+<div class="work-body">
+<h3 class="work-title">産直野菜のオンライン販売・管理サイト</h3>
+<p class="work-desc">
+新鮮な野菜を直感的に購入できるEC・管理プロトタイプ。スマホ片手にリアルタイムで在庫状況や注文管理ができるUIを設計しました。
+</p>
+<ul class="work-meta">
+<li><strong>担当範囲：</strong>UIデザイン / フロントエンド / バックエンド連携</li>
+<li><strong>使用技術：</strong>HTML / CSS / Python (FastAPI)</li>
+</ul>
+<a href="https://yasai-chokubai-system.onrender.com/" class="work-link" target="_blank" rel="noopener">実際のサイトを見る →</a>
+</div>
+</article>
+
+<!-- 作品カード 7 -->
+<article class="work-card">
+<div class="mockup-frame">
+<img src="images/kekonshki-mockup.webp" alt="ウェディング招待サイトのモックアップ" loading="lazy">
+<span class="work-badge">LP・イベントサイト</span>
+</div>
+<div class="work-body">
+<h3 class="work-title">オリジナル ウェディング案内サイト</h3>
+<p class="work-desc">
+ゲストがスマホで招待状や会場案内を楽しく確認できる特設ページ。温かみのあるイラスト・装飾とスムーズなスクロール演出を取り入れました。
+</p>
+<ul class="work-meta">
+<li><strong>担当範囲：</strong>企画・構成 / デザイン / コーディング</li>
+<li><strong>使用ツール：</strong>Photopea / HTML / CSS / JavaScript</li>
+</ul>
+<a href="https://happyreo3728-ship-it.github.io/koko-/kekonshiki/" class="work-link" target="_blank" rel="noopener">実際のサイトを見る →</a>
+</div>
+</article>
+
+<!-- 作品カード 8 -->
+<article class="work-card">
+<div class="mockup-frame">
+<!-- ★ここにPCとスマホが並んだWebPモックアップ画像を指定 -->
+<img src="images/room2-mockup.webp" alt="リアルタイム内見・物件管理Webアプリのモックアップ" loading="lazy">
+<span class="work-badge">Python / Webアプリ</span>
+</div>
+<div class="work-body">
+<h3 class="work-title">RoomStream Pro（空き部屋・内見管理アプリ）</h3>
+<p class="work-desc">
+Pythonで制作したリアルタイム内見録画・物件検索・原状回復エビデンス管理アプリ。空き部屋一覧の検索やステータス絞り込みをPC・スマホ両方から快適に操作できるよう設計しました。
+</p>
+<ul class="work-meta">
+<li><strong>担当範囲：</strong>企画・設計 / フロントエンド・バックエンド実装 / デプロイ</li>
+<li><strong>使用ツール：</strong>Python / HTML・CSS / Render</li>
+</ul>
+<a href="https://room2-50ds.onrender.com" class="work-link" target="_blank" rel="noopener">実際のサイトを見る →</a>
+</div>
+</article>
+<!-- 追加 1：動画作品 -->
+<article class="pf-card">
+  <div class="pf-card-img-wrap">
+    <span class="pf-badge">動画制作</span>
+    <video controls preload="metadata" class="pf-card-img">
+      <source src="my-video.mp4" type="video/mp4">
+      お使いのブラウザは動画再生に対応していません。
+    </video>
+  </div>
+  <div class="pf-card-body">
+    <h3 class="pf-card-title">動画作品（my-vbideo4）</h3>
+    <p class="pf-card-desc">
+      構成・編集を行った動画作品です。ブラウザ上で再生してご確認いただけます。
+    </p>
+    <div class="pf-card-meta">
+      <p><strong>担当範囲：</strong>企画・編集</p>
+      <p><strong>使用ツール：</strong>動画編集ソフト</p>
+    </div>
+  </div>
+</article>
+
+<!-- 追加 2：素晴らしい〜空（花火アプリ） -->
+<a href="https://st964708.static.jp/type01/" target="_blank" rel="noopener noreferrer" class="pf-card">
+  <div class="pf-card-img-wrap">
+    <span class="pf-badge">Webアプリ制作</span>
+    <!-- ↓ サムネイル画像のファイル名に合わせて書き換えてください -->
+    <img src="images/hana.webp" alt="素晴らしい〜空 花火Webアプリ" class="pf-card-img" loading="lazy">
+  </div>
+  <div class="pf-card-body">
+    <h3 class="pf-card-title">素晴らしい〜空（花火アニメーション）</h3>
+    <p class="pf-card-desc">
+      画面のクリック・タップや「自動打ち上げ」ボタンで夜空に花火が上がる、インタラクティブなWebサイトです。
+    </p>
+    <div class="pf-card-meta">
+      <p><strong>担当範囲：</strong>企画・デザイン / 実装</p>
+      <p><strong>使用ツール：</strong>HTML / CSS / JavaScript</p>
+    </div>
+    <span class="pf-card-link">実際のサイトを見る →</span>
+  </div>
+</a>
+
+
+</div>
+</div>
+</section>
+
+<!-- できること・スキル -->
+<section id="skills" class="section skills">
+<div class="container">
+<div class="section-header">
+<span class="en-title">Skills</span>
+<h2>できること・スキル</h2>
+</div>
+
+<div class="skills-grid">
+<div class="skill-card">
+<div class="skill-icon">🎨</div>
+<h3>Webデザイン・画像制作</h3>
+<p class="skill-tools">Photoshop / Photopea / Squoosh</p>
+<p class="skill-text">
+ターゲットに寄り添う優しい・可愛いデザインが得意です。バナーやロゴ制作、表示速度を高めるWebP画像への最適化まで丁寧に対応します。
+</p>
+</div>
+
+<div class="skill-card">
+<div class="skill-icon">💻</div>
+<h3>Webサイト構築</h3>
+<p class="skill-tools">HTML / CSS / JavaScript / TypeScript</p>
+<p class="skill-text">
+デザインの意図を忠実に再現し、PC・タブレット・スマホのどの画面でも崩れないレスポンシブなWebサイトを実装します。
+</p>
+</div>
+
+<div class="skill-card">
+<div class="skill-icon">⚙️</div>
+<h3>アプリ開発・公開サポート</h3>
+<p class="skill-tools">React / Python / GitHub / Vercel</p>
+<p class="skill-text">
+動きのあるUI実装や小規模なWebアプリケーション開発、サーバーへの公開作業までワンストップでご相談いただけます。
+</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 自己紹介・これまでの経験 -->
+<section id="about" class="section about">
+<div class="container">
+<div class="section-header">
+<span class="en-title">About</span>
+<h2>自己紹介・これまでの歩み</h2>
+</div>
+
+<div class="about-box">
+<div class="about-avatar">
+<!-- ★ご自身のアイコンイラストや写真に差し替え可能 -->
+<img src="https://placehold.co/300x300/ffe4e8/d67a8c?text=Profile" alt="プロフィールアイコン">
+</div>
+<div class="about-content">
+<h3>はじめまして！Webデザイナー・フロントエンドエンジニアです。</h3>
+<p>
+デザインツール（Photoshop / Photopea）を用いたグラフィック制作と、HTML/CSS・JavaScript・Pythonを用いたWeb開発の両方を学び、実践しています。「見る人がホッとする可愛さ」と「迷わず使える分かりやすさ」を大切に制作しています。
+</p>
+
+<div class="history-box">
+<h4>これまでの制作・経験（一部抜粋）</h4>
+<ul class="history-list">
+<li>
+<span class="history-tag">Web制作</span>
+店舗・ブランド向けWebサイト（和菓子店サイト・観光案内サイト等）のデザイン・コーディング
+</li>
+<li>
+<span class="history-tag">アプリ開発</span>
+PythonやReactを用いた直販サイトプロトタイプ・便利ツールの設計・公開
+</li>
+<li>
+<span class="history-tag">グラフィック</span>
+Web用バナー、ロゴデザイン、PC・スマホモックアップ制作およびWebP軽量化対応
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- お問い合わせ -->
+<section id="contact" class="section contact">
+<div class="container contact-inner">
+<span class="en-title">Contact</span>
+<h2>お仕事のご相談・お問い合わせ</h2>
+<p>
+Webサイト制作、LPデザイン、バナー作成など、<br>
+小さなご相談からでもお気軽にお声がけください。丁寧・迅速にご返信いたします。
+</p>
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=happyreo3728@gmail.com&su=%E3%83%9D%E3%83%BC%E3%83%88%E3%83%95%E3%82%A9%E3%83%AA%E3%82%AA%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E3%81%AE%E3%81%94%E7%9B%B8%E8%AB%87" target="_blank" rel="noopener noreferrer" class="btn-primary">メールで相談する ✉️</a>
+</div>
+</section>
+
+<!-- フッター -->
+<footer class="footer">
+    <nav class="footer-nav">
+        <a href="#works">Works</a>
+        <a href="#skills">Skills</a>
+        <a href="#about">About</a>
+    </nav>
+    <p>&copy; 2026 My Portfolio.Works・Skills・About ・All Rights Reserved.</p>
+</footer>
+<script>
+(() => {
+const canvas = document.getElementById("tokimekiCosmicCanvas");
+if (!canvas) return;
+const ctx = canvas.getContext("2d");
+
+let width = 0;
+let height = 0;
+let dpr = Math.min(window.devicePixelRatio || 1, 2);
+
+const resize = () => {
+width = window.innerWidth;
+height = window.innerHeight;
+dpr = Math.min(window.devicePixelRatio || 1, 2);
+canvas.width = Math.floor(width * dpr);
+canvas.height = Math.floor(height * dpr);
+ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+};
+resize();
+window.addEventListener("resize", resize);
+
+const render = (now) => {
+ctx.clearRect(0, 0, width, height);
+requestAnimationFrame(render);
+};
+
+requestAnimationFrame(render);
+})();
+</script>
+</body>
+</html>
